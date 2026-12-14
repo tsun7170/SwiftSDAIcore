@@ -1,4 +1,8 @@
 # SwiftSDAIcore
+
+[![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Ftsun7170%2FSwiftSDAIcore%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/tsun7170/SwiftSDAIcore)
+[![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Ftsun7170%2FSwiftSDAIcore%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/tsun7170/SwiftSDAIcore)
+
 The runtime environment for the exp2swift translated EXPRESS codes.
 
 by Tsutomu Yoshida, Minokamo Japan.
